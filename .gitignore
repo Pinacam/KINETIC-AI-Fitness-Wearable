@@ -1,0 +1,10 @@
+# Arduino generated outputs and local build artifacts
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+.DS_Store
+Thumbs.db
